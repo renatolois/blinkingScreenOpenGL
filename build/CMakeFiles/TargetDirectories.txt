@@ -1,0 +1,3 @@
+/home/lois/projects/blinkingScreenOpenGl/build/CMakeFiles/main.dir
+/home/lois/projects/blinkingScreenOpenGl/build/CMakeFiles/edit_cache.dir
+/home/lois/projects/blinkingScreenOpenGl/build/CMakeFiles/rebuild_cache.dir

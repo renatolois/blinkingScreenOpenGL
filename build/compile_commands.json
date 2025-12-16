@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/home/lois/projects/blinkingScreenOpenGl/build",
+  "command": "/usr/sbin/cc  -I/home/lois/projects/blinkingScreenOpenGl/external/glad/include -std=gnu11 -o CMakeFiles/main.dir/main.c.o -c /home/lois/projects/blinkingScreenOpenGl/main.c",
+  "file": "/home/lois/projects/blinkingScreenOpenGl/main.c",
+  "output": "CMakeFiles/main.dir/main.c.o"
+},
+{
+  "directory": "/home/lois/projects/blinkingScreenOpenGl/build",
+  "command": "/usr/sbin/cc  -I/home/lois/projects/blinkingScreenOpenGl/external/glad/include -std=gnu11 -o CMakeFiles/main.dir/external/glad/src/glad.c.o -c /home/lois/projects/blinkingScreenOpenGl/external/glad/src/glad.c",
+  "file": "/home/lois/projects/blinkingScreenOpenGl/external/glad/src/glad.c",
+  "output": "CMakeFiles/main.dir/external/glad/src/glad.c.o"
+}
+]
